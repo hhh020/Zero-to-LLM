@@ -1,0 +1,21 @@
+name: zero-to-llm-finance
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=2.0
+  - matplotlib>=3.9
+  - pytest>=8.3
+  - ruff>=0.7
+  - pip
+  # Uncomment as you advance:
+  # Stage 1 Project:
+  # - scikit-learn>=1.5
+  # Stage 2-3 (Deep Learning / Mini-GPT):
+  # - pytorch>=2.5
+  # Stage 4 (LLM Agent & RAG):
+  # - httpx>=0.27
+  # - pydantic>=2.9
+  # - python-dotenv>=1.0
+  # - pip:
+  #     - rank-bm25>=0.2.2
